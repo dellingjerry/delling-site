@@ -1,0 +1,10 @@
+# 站点内部工作记录不对外部署
+/*.md
+!README.md
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
